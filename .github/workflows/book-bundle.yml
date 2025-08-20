@@ -1,0 +1,74 @@
+name: Build and Bundle Book
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-book:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install system dependencies (Pandoc + XeLaTeX)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended texlive-plain-generic
+
+      - name: Install Python dependencies with uv
+        run: |
+          uv sync --all-groups --frozen
+
+      - name: Run book generation script
+        run: |
+          uv run organize_book.py
+
+      - name: List generated files
+        run: ls -la dist/
+
+      - name: Upload book artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-development-book
+          path: dist/
+          retention-days: 7
+
+      - name: Create GitHub Release
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
+        uses: softprops/action-gh-release@v1
+        with:
+          files: |
+            dist/Android_Development_With_Kotlin.epub
+            dist/Android_Development_With_Kotlin.pdf
+            dist/Android_Development_With_Kotlin.html
+          tag_name: book-v${{ github.run_number }}
+          name: Book Release v${{ github.run_number }}
+          body: |
+            Automated book build from ${{ github.sha }}
+
+            Includes:
+            - EPUB format for e-readers
+            - PDF format for printing
+            - HTML format for web viewing
+
+            Generated on ${{ github.event.head_commit.timestamp }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,4 @@
+ebooklib==0.17.1
+PyYAML==6.0.1
+Markdown==3.4.4
+pygments==2.19.2

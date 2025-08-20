@@ -1,0 +1,16 @@
+<html>
+    <head>
+        <title>Complete Android Development with Kotlin</title>
+        <style>
+            body { text-align: center; font-family: sans-serif; }
+            h1 { font-size: 2.5em; margin-top: 2em; }
+            h2 { font-size: 1.5em; font-weight: normal; }
+            .subtitle { color: #555; }
+        </style>
+    </head>
+    <body>
+        <h1>Complete Android Development with Kotlin</h1>
+        <h2 class="subtitle">A Comprehensive Guide to Modern Android App Development</h2>
+        <p>Generated on {{ date }}</p>
+    </body>
+</html>

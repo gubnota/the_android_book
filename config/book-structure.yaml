@@ -1,0 +1,81 @@
+sections:
+  Introduction:
+    - Complete_Android_Development_Course_in_Kotlin_for_Beginners_2023.md
+    - Top_10_Advanced_Android_Development_Topics_You_Must_Know_Android_Studio_Tutorials_All_in_One.md
+
+  Fundamentals:
+    - Платформа (Android lifecycle).md
+    - Fragment_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - ListView_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - RecyclerView_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - Spinner_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - Alert_Dialog_Box_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - Splash_Screen_in_Android_Studio_using_Kotlin_Latest_2023_API_Method.md
+    - ViewPager2_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - Bottom_Navigation_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - Navigation_Drawer_in_Android_Studio_using_Kotlin_Explanation.md
+    - Navigation_Drawer_and_Bottom_Navigation_View_in_Android_Studio_Kotlin.md
+    - Navigation_Component_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+
+  Data Management:
+    - Shared_Preferences_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - Data_Binding_and_View_Binding_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - ROOM_Database_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - Retrofit_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+
+  Architecture & Patterns:
+    - architecture.md
+    - patterns.md
+    - MVVM_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - ViewModel_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - Live_Data_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+
+  Asynchronous Programming:
+    - Асинхронное программирование и популярные библиотеки.md
+    - Coroutines_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+
+  Dependency Injection:
+    - Dependency_Injection_using_Dagger_Hilt_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+
+  Firebase Integration:
+    - CRUD_using_Firebase_Realtime_Database_in_Android_Studio_using_Kotlin_Create_Read_Update_Delete.md
+    - Store_Data_using_Firebase_Realtime_Database_in_Android_Studio_CRUD_Create_Kotlin.md
+    - Retrieve_Data_from_Firebase_Realtime_Database_in_Android_Studio_CRUD_Read_Kotlin.md
+    - Update_Data_in_Firebase_Realtime_Database_in_Android_Studio_CRUD_Update_Kotlin.md
+    - Delete_Data_using_Firebase_Realtime_Database_in_Android_Studio_CRUD_Delete_Kotlin.md
+    - Login_and_Signup_using_Firebase_Authentication_in_Android_Studio_Kotlin.md
+    - Login_and_Signup_using_Firebase_Realtime_Database_in_Android_Studio_Kotlin.md
+
+  SQLite Database:
+    - Login_and_Signup_using_SQLite_in_Android_Studio_Kotlin.md
+    - Notes_App_Store_Data_in_SQLite_Database_in_Android_Studio_using_Kotlin_CRUD_Part_1.md
+    - Notes_App_Retrieve_Data_from_SQLite_Database_in_Android_Studio_using_Kotlin_CRUD_Part_2.md
+    - Notes_App_Update_Data_in_SQLite_Database_in_Android_Studio_using_Kotlin_CRUD_Part_3.md
+    - Notes_App_Delete_Data_from_SQLite_Database_in_Android_Studio_using_Kotlin_CRUD_Part_4.md
+    - Notes_App_CRUD_SQLite_Database_in_Android_Studio_using_Kotlin_Create_Read_Update_Delete_Data.md
+
+  Practical Projects:
+    - BMI_Calculator_in_Android_Studio_using_Kotlin_Beginners_Project.md
+    - Stopwatch_in_Android_Studio_using_Kotlin_Beginners_Projects.md
+    - Quiz_App_in_Android_Studio_using_Kotlin_Beginners_Projects.md
+    - The_Notes_App_MVVM_ROOM_Database_in_Android_Studio_using_Kotlin_CRUD.md
+    - Notes_App_MVVM_ROOM_Database_in_Android_Studio_using_Kotlin_Part_1_Prerequisites_XML_Design.md
+    - Notes_App_MVVM_ROOM_Database_in_Android_Studio_using_Kotlin_Part_2_Setup_Room_Database.md
+    - Notes_App_MVVM_ROOM_Database_in_Android_Studio_using_Kotlin_Part_3_Adapter_ViewModel.md
+    - Notes_App_MVVM_ROOM_Database_in_Android_Studio_using_Kotlin_Part_4_Fragments_Final_Output.md
+    - The_News_App_in_Android_Studio_using_Kotlin_Android_Knowledge.md
+    - News_App_in_Android_Studio_using_Kotlin_Part_1_Prerequisites_XML_Design.md
+    - News_App_in_Android_Studio_using_Kotlin_Part_2_Retrofit_News_API.md
+    - News_App_in_Android_Studio_using_Kotlin_Part_3_Setup_ROOM_Database.md
+    - News_App_in_Android_Studio_using_Kotlin_Part_4_Adapter_Repository.md
+    - News_App_in_Android_Studio_using_Kotlin_Part_5_ViewModel_Factory.md
+    - News_App_in_Android_Studio_using_Kotlin_Last_Part_6_Fragments_Final_Output.md
+    - Top_3_Android_Apps_in_Android_Studio_using_Kotlin_Tutorial_for_Beginners.md
+
+  Authentication Methods:
+    - Types_of_Login_and_Signup_in_Android_Studio_using_Kotlin_Authentication_SQLite_Firebase_Realtime.md
+
+  Algorithms & Interview Preparation:
+    - Алгоритмы и структуры данных (практика).md
+    - Top_7_Algorithms_for_Coding_Interviews_Explained_SIMPLY.md
+    - 10_Common_Coding_Interview_Problems_Solved.md
